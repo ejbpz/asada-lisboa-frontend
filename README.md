@@ -258,3 +258,17 @@ No Docker runtime environment variables or persistent volumes are required by th
 - **Frontend:** [asada-lisboa-frontend](https://github.com/ejbpz/asada-lisboa-frontend)
 - **Backend:** [asada-lisboa-backend](https://github.com/ejbpz/asada-lisboa-backend)
 - **Docker Hub:** [ejbpz/asada-lisboa-frontend](https://hub.docker.com/r/ejbpz/asada-lisboa-frontend)
+
+## Author
+
+Developed and maintained by **ejbpz**.
+
+## License
+
+Copyright (C) 2026 ejbpz.
+
+This project is licensed under the **GNU General Public License v3.0 only**.
+
+You are free to use, study, modify, and distribute this software under the terms and conditions of the license.
+
+See the [LICENSE](LICENSE) file for the complete license text.
