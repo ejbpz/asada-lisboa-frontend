@@ -1,5 +1,5 @@
 
-# ASADA de Urbanización Lisboa — Frontend
+# ASADA de Urbanización Lisboa - Frontend
 
 Frontend application for the ASADA de Urbanización Lisboa institutional website and administrative platform.
 
